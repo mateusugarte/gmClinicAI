@@ -60,7 +60,7 @@ const App: React.FC = () => {
   if (!isLoggedIn) return <Auth onLogin={handleLogin} />;
 
   return (
-    <div className="selection:bg-transparent">
+    <div className="selection:bg-transparent min-h-screen">
       <InfiniteGrid />
       <Layout 
         currentPage={currentPage} 
@@ -69,7 +69,7 @@ const App: React.FC = () => {
         theme={theme}
         toggleTheme={toggleTheme}
       >
-        <div className={`transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isNavigating ? 'opacity-0 translate-y-4 scale-95 blur-sm' : 'opacity-100 translate-y-0 scale-100 blur-0'}`}>
+        <div className={`transition-all duration-700 ease-[cubic-bezier(0.15,0,0,1)] ${isNavigating ? 'opacity-0 translate-y-4 blur-md' : 'opacity-100 translate-y-0 blur-0'}`}>
           {currentPage === 'dashboard' && <Dashboard />}
           {currentPage === 'agendas' && <Agendas />}
           {currentPage === 'crm' && <CRM />}
