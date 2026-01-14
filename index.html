@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GM CLINIC AI | LUXE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg-main: #FBFBFA;
+        --brand-color: #83100A;
+        --brand-color-rgb: 131, 16, 10;
+        --text-primary: #1A1A1A;
+        --text-secondary: #666666;
+        --card-bg: #FFFFFF;
+        --input-bg: #F8F8F6;
+        --input-shadow: rgba(0,0,0,0.02);
+        --input-focus-ring: rgba(131, 16, 10, 0.05);
+        --glass-border: rgba(0, 0, 0, 0.05);
+      }
+
+      .dark {
+        --bg-main: #0A0A0A;
+        --brand-color: #FF3B30;
+        --brand-color-rgb: 255, 59, 48;
+        --text-primary: #FDFCF0;
+        --text-secondary: rgba(253, 252, 240, 0.4);
+        --card-bg: #121212;
+        --input-bg: #1C1C1E;
+        --input-shadow: rgba(0,0,0,0.5);
+        --input-focus-ring: rgba(255, 59, 48, 0.1);
+        --glass-border: rgba(255, 255, 255, 0.05);
+      }
+
+      * {
+        -webkit-tap-highlight-color: transparent;
+        outline: none !important;
+      }
+
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: var(--bg-main);
+        color: var(--text-primary);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        transition: background-color 0.5s ease;
+      }
+
+      .custom-input {
+        font-weight: 500;
+        font-size: 0.85rem;
+        color: var(--text-primary);
+        background-color: var(--input-bg);
+        box-shadow: 0 4px 12px var(--input-shadow);
+        border-radius: 16px;
+        border: 1px solid var(--glass-border);
+        padding: 1rem 1.4rem;
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        width: 100%;
+      }
+
+      .custom-input:focus {
+        background-color: #FFF;
+        border-color: var(--brand-color);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+      }
+
+      .modal-backdrop-super {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        backdrop-filter: blur(40px) saturate(180%);
+        background-color: rgba(255, 255, 255, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .dark .modal-backdrop-super {
+        background-color: rgba(0, 0, 0, 0.7);
+      }
+
+      .modal-card-solid {
+        background-color: var(--card-bg) !important;
+        box-shadow: 0 100px 150px -50px rgba(0,0,0,0.2);
+        border: 1px solid var(--glass-border);
+        border-radius: 40px;
+        width: 100%;
+        max-width: 650px;
+        position: relative;
+        z-index: 1001;
+      }
+
+      .select-none {
+        user-select: none;
+        -webkit-user-drag: none;
+      }
+
+      h1, h2, h3 { font-weight: 800; letter-spacing: -0.04em; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
